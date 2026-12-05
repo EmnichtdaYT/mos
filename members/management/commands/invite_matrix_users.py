@@ -64,7 +64,7 @@ class Command(BaseCommand):
         members_should.add("@metalab_room_owner_bot:matrix.org")
 
         if(settings.MATRIX_ADDITIONAL_INVITED_USERS):
-            members_should.update(settings.MATRIX_ADDITIONAL_INVITED_USERS)
+            members_should.update(eval(settings.MATRIX_ADDITIONAL_INVITED_USERS))
         
         members_is = get_channel_members()
 
